@@ -42,4 +42,4 @@ Cloud Cost Estimator is a web-based application that helps users estimate AWS cl
 
 ## Author
 
-Sabitha Reddy
+Keerthi
